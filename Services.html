@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Services | Christ Life Restoration Ministries</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia;
+            background: #fffaf0;
+            color: #30253b;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #2c1446;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        nav a:hover,
+        .active {
+            color: #e6c76b;
+        }
+
+        header {
+            background: linear-gradient(rgba(48, 15, 72, .7), rgba(105, 45, 145, .7)), url("church.jpg") center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 55px;
+        }
+
+        section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 45px auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #54218a;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 15px;
+            border-top: 5px solid #c9a24d;
+            box-shadow: 0 5px 15px #ddd;
+        }
+
+        .card h3 {
+            color: #6f2dbd;
+            margin: 8px;
+        }
+
+        .day {
+            color: #8b6a1f;
+            font-weight: bold;
+        }
+
+        .ministries {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .worship {
+            background: linear-gradient(rgba(84, 33, 138, .8), rgba(124, 59, 178, .8)), url("church.jpg") center/cover;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .worship h2 {
+            color: white;
+        }
+
+        .verse {
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .expect {
+            background: #f2e7ff;
+            padding: 30px;
+            border-left: 6px solid #c9a24d;
+        }
+
+        .expect li {
+            margin: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #c9a24d;
+            color: #2c1446;
+            padding: 12px 20px;
+            margin: 15px 5px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #2c1446;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width:700px) {
+
+            nav,
+            .grid {
+                display: block;
+            }
+
+            nav a {
+                display: inline-block;
+            }
+
+            .card {
+                margin: 12px 0;
+            }
+
+            header h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <b>Christ Life Restoration Ministries</b>
+        <div>
+            <a href="Christ%20Life.html">Home</a>
+            <a href="Hope%20&%20Strength.html">Hope & Strength</a>
+            <a href="About%20Us.html">About Us</a>
+            <a href="Contacts.html">Contact</a>
+            <a href="Programmer.html">Site Developer</a>
+            <a class="active" href="Services.html">Services</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Our Services</h1>
+        <p>Come and worship with us, grow in God's Word, and experience the love of Christ.</p>
+    </header>
+
+    <section class="intro">
+        <h2>Worship, Grow & Serve</h2>
+        <p>At Christ Life Restoration Ministries, we believe that church is more than a place to attend. It is a family
+            where we worship, learn God's Word, pray, encourage one another, and serve our community.</p>
+        <p>Everyone is welcome. There is a place for you here.</p>
+    </section>
+
+    <section>
+        <h2>Weekly Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>⛪ Sunday Worship</h3>
+                <p class="day">Every Sunday</p>
+                <p>09:00 AM – 12:00 PM</p>
+                <p>Worship, praise, prayer, fellowship, and God's Word.</p>
+            </div>
+            <div class="card">
+                <h3>📖 Bible Study</h3>
+                <p class="day">Every Wednesday</p>
+                <p>05:30 PM – 07:00 PM</p>
+                <p>Study God's Word and grow together in faith.</p>
+            </div>
+            <div class="card">
+                <h3>🙏 Prayer Meeting</h3>
+                <p class="day">Every Friday</p>
+                <p>05:30 PM – 07:00 PM</p>
+                <p>Seek God together through prayer and intercession.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Our Ministries</h2>
+        <div class="grid ministries">
+            <div class="card">
+                <h3>🙏 Prayer Ministry</h3>
+                <p>Seek God's guidance and pray for others.</p>
+            </div>
+            <div class="card">
+                <h3>🌟 Youth Ministry</h3>
+                <p>Help young people grow in Christ and discover their purpose.</p>
+            </div>
+            <div class="card">
+                <h3>🌷 Women's Ministry</h3>
+                <p>Encourage one another, grow spiritually, and build friendships.</p>
+            </div>
+            <div class="card">
+                <h3>🛡️ Men's Ministry</h3>
+                <p>Grow in faith, support families, and serve God.</p>
+            </div>
+            <div class="card">
+                <h3>❤️ Community Outreach</h3>
+                <p>Show Christ's love through kindness and service.</p>
+            </div>
+            <div class="card">
+                <h3>🕊️ Pastoral Care & Counseling</h3>
+                <p>Provide prayer, encouragement, and pastoral support.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="worship">
+        <h2>Come and Worship With Us</h2>
+        <p>Come as you are, with your questions, burdens, hopes, and dreams.</p>
+        <p class="verse">"I was glad when they said unto me, Let us go into the house of the Lord."<br>Psalm 122:1</p>
+    </div>
+
+    <section class="expect">
+        <h2>What Can You Expect?</h2>
+        <ul>
+            <li>A warm and welcoming church family.</li>
+            <li>Worship and praise centered on Jesus Christ.</li>
+            <li>Biblical teaching from God's Word.</li>
+            <li>Opportunities to pray and receive encouragement.</li>
+            <li>Fellowship with other believers.</li>
+            <li>Opportunities to serve God and the community.</li>
+        </ul>
+    </section>
+
+    <section style="text-align:center">
+        <h2>We Would Love to Welcome You</h2>
+        <p>Plan your visit and join us for worship.</p>
+        <a class="button" href="Christ Life.html">Contact Us</a>
+        <a class="button" href="About Us.html">Learn More About Us</a>
+        <a class="button" href="Hope & Strength.html">Find Hope & Strength</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2018–2026 Christ Life Restoration Ministries.</p>
+        <p>Faith • Hope • Love • Restoration</p>
+    </footer>
+
+</body>
+
+</html>

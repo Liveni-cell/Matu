@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Christ Life Restoration Ministries</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #fffaf0;
+            color: #30253b;
+            line-height: 1.6;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 6%;
+            background: #2c1446;
+        }
+
+        .church-name {
+            color: white;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover,
+        .active {
+            color: #e6c76b;
+        }
+
+        header {
+            background: linear-gradient(rgba(48, 15, 72, .9), rgba(105, 45, 145, .9));
+            color: white;
+            text-align: center;
+            padding: 75px 20px 85px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 50px auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #54218a;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .intro p {
+            margin-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .ministries {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            text-align: center;
+            border-radius: 12px;
+            border-top: 5px solid #c9a24d;
+            box-shadow: 0 4px 12px #ddd;
+        }
+
+        .card h3 {
+            color: #6f2dbd;
+            margin: 6px 0;
+        }
+
+        .day {
+            color: #8b6a1f;
+            font-weight: bold;
+        }
+
+        .worship {
+            background: linear-gradient(135deg, #54218a, #7c3bb2);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .worship p {
+            max-width: 650px;
+            margin: 8px auto;
+        }
+
+        .verse {
+            margin-top: 18px;
+            font-style: italic;
+            font-size: 19px;
+        }
+
+        .verse span {
+            display: block;
+            margin-top: 6px;
+            color: #f0d27d;
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        .expect {
+            background: #f2e7ff;
+            padding: 28px;
+            border-left: 6px solid #c9a24d;
+            border-radius: 8px;
+        }
+
+        .expect li {
+            margin: 6px 0 6px 20px;
+        }
+
+        .button {
+            display: inline-block;
+            margin: 14px 5px;
+            padding: 11px 20px;
+            border-radius: 22px;
+            background: #c9a24d;
+            color: #2c1446;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #e6c76b;
+        }
+
+        footer {
+            background: #2c1446;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        footer p {
+            margin: 3px;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .grid,
+            .ministries {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="church-name">Christ Life Restoration Ministries</div>
+        <ul class="nav-links">
+            <li><a href="Christ%20Life.html">Home</a></li>
+            <li><a href="Hope%20&%20Strength.html">Hope & Strength</a></li>
+            <li><a href="About%20Us.html">About Us</a></li>
+            <li><a href="Contacts.html">Contact</a></li>
+            <li><a href="Programmer.html">Site Developer</a></li>
+            <li><a href="Services.html">Services</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Our Services</h1>
+        <p>Come worship with us, dig into God's Word, and get to know a family that's walking this out together.</p>
+    </header>
+
+    <section class="intro">
+        <h2>Worship, Grow & Serve</h2>
+        <p>Church isn't just something we show up to on Sunday. It's where we pray for each other, study Scripture, and
+            actually get involved in each other's lives — not just sit in the same room once a week.</p>
+        <p>Come as you are. New here, unsure about faith, or you've walked with God for years — there's a seat for you.
+        </p>
+    </section>
+
+    <section>
+        <h2>Weekly Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>⛪ Sunday Worship</h3>
+                <p class="day">Sundays</p>
+                <p>9:00 – 12:00</p>
+                <p>Worship, prayer, and preaching. Come hungry.</p>
+            </div>
+            <div class="card">
+                <h3>📖 Bible Study</h3>
+                <p class="day">Wednesdays</p>
+                <p>5:30 – 7:00pm</p>
+                <p>We dig into the Word together, question by question.</p>
+            </div>
+            <div class="card">
+                <h3>🙏 Prayer Meeting</h3>
+                <p class="day">Fridays</p>
+                <p>5:30 – 7:00pm</p>
+                <p>An hour and a half of just seeking God together.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Our Ministries</h2>
+        <div class="grid ministries">
+            <div class="card">
+                <h3>🙏 Prayer Ministry</h3>
+                <p>A group that carries the church's needs to God every week.</p>
+            </div>
+            <div class="card">
+                <h3>🌟 Youth Ministry</h3>
+                <p>Helping teens figure out who they are in Christ.</p>
+            </div>
+            <div class="card">
+                <h3>🌷 Women's Ministry</h3>
+                <p>Fellowship, honest conversation, and support for the women of our church.</p>
+            </div>
+            <div class="card">
+                <h3>🛡️ Men's Ministry</h3>
+                <p>Building men who lead their homes and show up for each other.</p>
+            </div>
+            <div class="card">
+                <h3>❤️ Community Outreach</h3>
+                <p>Getting outside the walls to actually help people nearby.</p>
+            </div>
+            <div class="card">
+                <h3>🕊️ Pastoral Care & Counseling</h3>
+                <p>Someone to talk to when life gets heavy.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="worship">
+        <h2>Come and Worship With Us</h2>
+        <p>You don't need to have it figured out first. Bring the questions, the tired days, whatever you're carrying —
+            God meets people right where they're at.</p>
+        <p class="verse">
+            "I was glad when they said unto me, Let us go into the house of the Lord."
+            <span>Psalm 122:1</span>
+        </p>
+    </div>
+
+    <section class="expect">
+        <h2>What Can You Expect?</h2>
+        <ul>
+            <li>People who'll actually remember your name.</li>
+            <li>Worship that's about Jesus, not a performance.</li>
+            <li>Teaching straight from the Bible.</li>
+            <li>A place to pray and be prayed for.</li>
+            <li>Real fellowship, not small talk.</li>
+            <li>Chances to jump in and serve.</li>
+        </ul>
+    </section>
+
+    <section style="text-align:center">
+        <h2>We Would Love to Welcome You</h2>
+        <p>Come check us out — no pressure, just an open door.</p>
+        <a class="button" href="Christ Life.html">Contact Us</a>
+        <a class="button" href="About Us.html">Learn More About Us</a>
+        <a class="button" href="Hope & Strength.html">Find Hope & Strength</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2018–2026 Christ Life Restoration Ministries.</p>
+        <p>Faith • Hope • Love • Restoration</p>
+    </footer>
+
+</body>
+
+</html>
